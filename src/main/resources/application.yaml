@@ -1,11 +1,10 @@
+server:
+  port: ${SERVER_PORT:8080}
+
 spring:
-  application:
-    name: postgressfinalproject
-  datasource:
-    url: jdbc:postgresql://localhost:5432/ok
-    username: postgres
-    password: 1240562Na
-    driver-class-name: org.postgresql.Driver
+  profiles:
+    active: prod
+
   jpa:
     hibernate:
       ddl-auto: update
