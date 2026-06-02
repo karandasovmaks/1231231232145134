@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: postprojectshop
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ok
+    username: postgres
+    password: 1240562Na
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    database: POSTGRESQL
